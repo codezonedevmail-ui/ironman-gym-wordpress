@@ -1,0 +1,1736 @@
+# Copyright (C) 2025 OneTap
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Accessibility Widget by OneTap – Easy One-Click "
+"Accessibility Toolbar 2.5.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/accessibility-"
+"onetap\n"
+"POT-Creation-Date: 2026-09-28T22:21:56+02:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: accessibility-onetap\n"
+
+#. Plugin Name of the plugin
+#: accessibility-onetap.php
+msgid "Accessibility Widget by OneTap – Easy One-Click Accessibility Toolbar"
+msgstr ""
+"OneTap piekļūstamības logrīks – vienkārša vienas klikšķa piekļūstamības "
+"rīkjosla"
+
+#. Plugin URI of the plugin
+#: accessibility-onetap.php
+msgid "https://wponetap.com"
+msgstr "https://wponetap.com"
+
+#. Description of the plugin
+#: accessibility-onetap.php
+msgid ""
+"OneTap is a multilingual WordPress plugin designed for seamless website "
+"accessibility. With a simple one-click installation, it ensures your site "
+"meets accessibility standards without any hassle. Built for performance, "
+"providing an inclusive, user-friendly web environment for all visitors."
+msgstr ""
+"OneTap ir daudzvalodu WordPress spraudnis, kas paredzēts nevainojamai "
+"tīmekļa vietnes piekļūstamībai. Ar vienkāršu instalēšanu ar vienu klikšķi "
+"tas nodrošina, ka jūsu vietne atbilst piekļūstamības standartiem bez liekām "
+"rūpēm. Veidots veiktspējai, nodrošinot iekļaujošu un lietotājam draudzīgu "
+"vidi visiem apmeklētājiem."
+
+#. Author of the plugin
+#: accessibility-onetap.php
+#: admin/class-accessibility-onetap-settings-options.php:171
+#: admin/class-accessibility-onetap-settings-options.php:172
+#: public/class-accessibility-onetap-public.php:6032
+msgid "OneTap"
+msgstr "OneTap"
+
+#. Author URI of the plugin
+#: accessibility-onetap.php
+msgid "https://wponetap.com/"
+msgstr "https://wponetap.com/"
+
+#: admin/class-accessibility-onetap-admin.php:161
+msgid "Warning!"
+msgstr "Brīdinājums!"
+
+#: admin/class-accessibility-onetap-admin.php:162
+msgid "Please complete all fields."
+msgstr "Lūdzu, aizpildiet visus laukus."
+
+#: admin/class-accessibility-onetap-admin.php:163
+msgid ""
+"AltPilot could not be installed. Please try again from Plugins → Add New."
+msgstr ""
+"Neizdevās instalēt AltPilot. Mēģiniet vēlreiz sadaļā Spraudņi → Pievienot "
+"jaunu."
+
+#: admin/class-accessibility-onetap-admin.php:276
+msgid ""
+"Enjoying OneTap? If it makes your work easier, we’d love to get a quick "
+"review on WordPress.org – it would mean a lot to us and helps us keep "
+"improving the plugin for you "
+msgstr ""
+"Gefällt Ihnen OneTap? Wenn es Ihre Arbeit erleichtert, würden wir uns über "
+"eine schnelle Bewertung auf WordPress.org freuen – das bedeutet uns viel und "
+"hilft uns, das Plugin für Sie weiter zu verbessern "
+
+#: admin/class-accessibility-onetap-admin.php:281
+msgid "Don't show again"
+msgstr "Nicht mehr anzeigen"
+
+#: admin/class-accessibility-onetap-admin.php:284
+msgid "Maybe later"
+msgstr "Vielleicht später"
+
+#: admin/class-accessibility-onetap-admin.php:287
+msgid "Leave a Review"
+msgstr "Bewertung abgeben"
+
+#: admin/class-accessibility-onetap-admin.php:558
+#: admin/class-accessibility-onetap-settings-options.php:221
+#: admin/class-accessibility-onetap-settings-options.php:222
+#: admin/class-accessibility-onetap-settings-options.php:406
+#: admin/partials/header.php:97
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: admin/class-accessibility-onetap-admin.php:724
+msgid "Missing Alt-Text"
+msgstr "Fehlender Alt-Text"
+
+#. translators: 1: number of images without alt text, 2: total number of images in the media library
+#: admin/class-accessibility-onetap-admin.php:756
+msgid "%1$s / %2$s Images"
+msgstr "%1$s / %2$s Bilder"
+
+#: admin/class-accessibility-onetap-admin.php:763
+msgid ""
+"Alt text improves SEO and makes your content accessible to screen readers."
+msgstr ""
+"Alt-Text verbessert SEO und macht Ihre Inhalte für Screenreader zugänglich."
+
+#: admin/class-accessibility-onetap-admin.php:767
+msgid "Add Alt-Texts"
+msgstr "Alt-Texte hinzufügen"
+
+#: admin/class-accessibility-onetap-settings-manager.php:292
+#: admin/partials/header.php:32
+msgid "Upgrade to OneTap PRO"
+msgstr "Jaunināt uz OneTap PRO"
+
+#: admin/class-accessibility-onetap-settings-manager.php:292
+msgid "PRO"
+msgstr "PRO"
+
+#: admin/class-accessibility-onetap-settings-manager.php:561
+#: admin/class-accessibility-onetap-settings-manager.php:624
+msgid "Save Changes"
+msgstr "Saglabāt izmaiņas"
+
+#: admin/class-accessibility-onetap-settings-manager.php:654
+#: admin/class-accessibility-onetap-settings-manager.php:946
+#: admin/class-accessibility-onetap-settings-manager.php:1035
+#: admin/class-accessibility-onetap-settings-manager.php:1182
+#: admin/class-accessibility-onetap-settings-manager.php:2546
+msgid "This is a PRO Feature"
+msgstr "Šī ir PRO funkcija"
+
+#: admin/class-accessibility-onetap-settings-manager.php:655
+#: admin/class-accessibility-onetap-settings-manager.php:947
+#: admin/class-accessibility-onetap-settings-manager.php:1036
+#: admin/class-accessibility-onetap-settings-manager.php:1183
+#: admin/class-accessibility-onetap-settings-manager.php:2547
+msgid " to use this Feature."
+msgstr " lai izmantotu šo funkciju."
+
+#: admin/class-accessibility-onetap-settings-manager.php:656
+#: admin/class-accessibility-onetap-settings-manager.php:948
+#: admin/class-accessibility-onetap-settings-manager.php:1037
+#: admin/class-accessibility-onetap-settings-manager.php:1184
+#: admin/class-accessibility-onetap-settings-manager.php:2548
+msgid "Upgrade to Pro"
+msgstr "Jaunināt uz Pro"
+
+#: admin/class-accessibility-onetap-settings-manager.php:683
+#: admin/class-accessibility-onetap-settings-manager.php:1067
+msgid "Beta"
+msgstr "Beta"
+
+#: admin/class-accessibility-onetap-settings-manager.php:841
+#: admin/partials/settings.php:28
+msgid "Desktop"
+msgstr "Darbvirsma"
+
+#: admin/class-accessibility-onetap-settings-manager.php:847
+#: admin/partials/settings.php:32
+msgid "Tablet"
+msgstr "Planšetdators"
+
+#: admin/class-accessibility-onetap-settings-manager.php:853
+#: admin/partials/settings.php:36
+msgid "Mobile"
+msgstr "Mobilais"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1000
+msgid "Copied!"
+msgstr "Nokopēts!"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1000
+msgid "Failed!"
+msgstr "Neizdevās!"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1000
+msgid "Copy"
+msgstr "Kopēt"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1044
+msgid "Enter Custom Label"
+msgstr "Ievadiet pielāgotu etiķeti"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1096
+msgid "Save"
+msgstr "Saglabāt"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1173
+msgid "Select…"
+msgstr "Atlasīt…"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1174
+msgid "Search…"
+msgstr "Meklēt…"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1175
+msgid "No results found"
+msgstr "Rezultāti nav atrasti"
+
+#. translators: %s: name of the selected item.
+#: admin/class-accessibility-onetap-settings-manager.php:1254
+msgid "Remove %s"
+msgstr "Noņemt %s"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1400
+#: admin/class-accessibility-onetap-settings-manager.php:1768
+#: admin/class-accessibility-onetap-settings-manager.php:1969
+#: admin/class-accessibility-onetap-settings-options.php:599
+#: admin/class-accessibility-onetap-settings-options.php:659
+#: public/class-accessibility-onetap-public.php:6294
+#: public/class-accessibility-onetap-public.php:6333
+msgid "Default"
+msgstr "Noklusējums"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1729
+#: admin/class-accessibility-onetap-settings-manager.php:1905
+#: admin/class-accessibility-onetap-settings-options.php:543
+#: admin/class-accessibility-onetap-settings-options.php:603
+msgid "Default Language"
+msgstr "Noklusējuma valoda"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1730
+#: admin/class-accessibility-onetap-settings-manager.php:1906
+msgid "Display Options"
+msgstr "Anzeigeoptionen"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1977
+msgid "Disable All"
+msgstr "Alle deaktivieren"
+
+#: admin/class-accessibility-onetap-settings-manager.php:1978
+msgid "Enable All"
+msgstr "Alle aktivieren"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2019
+msgid "All"
+msgstr "Alle"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2020
+msgid "With Alt Text"
+msgstr "Mit Alt-Text"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2021
+msgid "Without Alt Text"
+msgstr "Ohne Alt-Text"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2035
+msgid "Filter images by alt text"
+msgstr "Bilder nach Alt-Text filtern"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2047
+msgid "Thumbnail"
+msgstr "Sīktēls"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2048
+#: admin/class-accessibility-onetap-settings-options.php:211
+#: admin/class-accessibility-onetap-settings-options.php:212
+#: admin/class-accessibility-onetap-settings-options.php:422
+#: admin/partials/header.php:91
+msgid "Alt Text"
+msgstr "Alt teksts"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2049
+msgid "Uploaded"
+msgstr "Augšupielādēts"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2050
+msgid "Actions"
+msgstr "Darbības"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2078
+msgid "Enter a Alt-text..."
+msgstr "Ievadiet alt tekstu..."
+
+#: admin/class-accessibility-onetap-settings-manager.php:2094
+msgid "Generate with AltPilot.ai"
+msgstr "Mit AltPilot.ai generieren"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2115
+msgid "No images found in Media Library."
+msgstr "Multivides bibliotēkā netika atrasts neviens attēls."
+
+#: admin/class-accessibility-onetap-settings-manager.php:2116
+msgid "No images match this filter."
+msgstr "Keine Bilder entsprechen diesem Filter."
+
+#: admin/class-accessibility-onetap-settings-manager.php:2118
+msgid ""
+"Upload images to your Media Library to start managing their alt text here."
+msgstr ""
+"Augšupielādējiet attēlus savā multivides bibliotēkā, lai šeit sāktu "
+"pārvaldīt to alternatīvo tekstu."
+
+#: admin/class-accessibility-onetap-settings-manager.php:2119
+msgid "Try choosing a different filter to see more of your images."
+msgstr "Mēģiniet izvēlēties citu filtru, lai redzētu vairāk savu attēlu."
+
+#: admin/class-accessibility-onetap-settings-manager.php:2147
+#: admin/class-accessibility-onetap-settings-manager.php:2152
+msgid "Previous"
+msgstr "Iepriekšējais"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2195
+#: admin/class-accessibility-onetap-settings-manager.php:2200
+msgid "Next"
+msgstr "Nākamais"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2295
+#: admin/class-accessibility-onetap-settings-manager.php:2332
+msgid "Generate with AI"
+msgstr "Ģenerēt ar MI"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2304
+#: admin/class-accessibility-onetap-settings-manager.php:2324
+msgid "Activate AltPilot"
+msgstr "Aktivizēt AltPilot"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2316
+msgid "Install AltPilot for free"
+msgstr "Instalēt AltPilot bez maksas"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2323
+msgid "Installing…"
+msgstr "Instalē…"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2669
+msgid "Active"
+msgstr "Aktīva"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2670
+msgid "Deactivate License"
+msgstr "Deaktivēt licenci"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2677
+msgid "Inactive"
+msgstr "Neaktīva"
+
+#: admin/class-accessibility-onetap-settings-manager.php:2678
+msgid "Activate License"
+msgstr "Aktivēt licenci"
+
+#: admin/class-accessibility-onetap-settings-options.php:182
+#: admin/class-accessibility-onetap-settings-options.php:183
+#: admin/partials/header.php:75
+msgid "Widget"
+msgstr "Logrīks"
+
+#: admin/class-accessibility-onetap-settings-options.php:191
+#: admin/class-accessibility-onetap-settings-options.php:192
+#: admin/class-accessibility-onetap-settings-options.php:414
+#: admin/partials/header.php:80
+msgid "Modules"
+msgstr "Moduļi"
+
+#: admin/class-accessibility-onetap-settings-options.php:200
+#: admin/class-accessibility-onetap-settings-options.php:201
+#: admin/class-accessibility-onetap-settings-options.php:1462
+#: admin/partials/header.php:85
+#: public/class-accessibility-onetap-public.php:6043
+msgid "Statement"
+msgstr "Paziņojums"
+
+#: admin/class-accessibility-onetap-settings-options.php:230
+#: admin/class-accessibility-onetap-settings-options.php:231
+#: admin/class-accessibility-onetap-settings-options.php:418
+msgid "Module Labels"
+msgstr "Moduļu etiķetes"
+
+#: admin/class-accessibility-onetap-settings-options.php:239
+#: admin/class-accessibility-onetap-settings-options.php:240
+#: admin/partials/header.php:56 admin/partials/header.php:61
+msgid "Get PRO"
+msgstr "Iegūt PRO"
+
+#: admin/class-accessibility-onetap-settings-options.php:410
+msgid "General settings"
+msgstr "Vispārīgie iestatījumi"
+
+#: admin/class-accessibility-onetap-settings-options.php:472
+msgid "Icons"
+msgstr "Ikonas"
+
+#: admin/class-accessibility-onetap-settings-options.php:483
+msgid ""
+"Customize your accessibility button's color, icon, and size to match your "
+"brand."
+msgstr ""
+"Pielāgojiet piekļūstamības pogas krāsu, ikonu un izmēru, lai tas atbilstu "
+"jūsu zīmolam."
+
+#: admin/class-accessibility-onetap-settings-options.php:483
+#: admin/class-accessibility-onetap-settings-options.php:544
+#: admin/class-accessibility-onetap-settings-options.php:604
+#: admin/class-accessibility-onetap-settings-options.php:682
+#: admin/partials/accessibility-status.php:1767
+msgid "See Documentation"
+msgstr "Skatīt dokumentāciju"
+
+#: admin/class-accessibility-onetap-settings-options.php:485
+msgid "Widget Design"
+msgstr "Logrīka dizains"
+
+#: admin/class-accessibility-onetap-settings-options.php:493
+msgid "Icon Size"
+msgstr "Ikonas izmērs"
+
+#: admin/class-accessibility-onetap-settings-options.php:509
+msgid "Add Border"
+msgstr "Pievienot apmali"
+
+#: admin/class-accessibility-onetap-settings-options.php:536
+msgid "Set your own branding colors to personalize the plugin's appearance."
+msgstr "Iestatiet savas zīmola krāsas, lai personalizētu spraudņa izskatu."
+
+#: admin/class-accessibility-onetap-settings-options.php:536
+msgid "Free WCAG Contrast-Checker"
+msgstr "Bezmaksas WCAG kontrasta pārbaudītājs"
+
+#: admin/class-accessibility-onetap-settings-options.php:537
+msgid "Widget Color"
+msgstr "Logrīka krāsa"
+
+#: admin/class-accessibility-onetap-settings-options.php:544
+#: admin/class-accessibility-onetap-settings-options.php:604
+msgid "Choose your preferred language for the plugin's interface."
+msgstr "Izvēlieties vēlamo spraudņa saskarnes valodu."
+
+#: admin/class-accessibility-onetap-settings-options.php:663
+msgid "Automatic Language detection"
+msgstr "Automātiska valodas noteikšana"
+
+#: admin/class-accessibility-onetap-settings-options.php:664
+msgid ""
+"When enabled, the toolbar language is automatically set based on the "
+"visitor's browser language."
+msgstr ""
+"Kad šī opcija ir ieslēgta, rīkjoslas valoda tiek automātiski iestatīta "
+"atbilstoši apmeklētāja pārlūkprogrammas valodai."
+
+#: admin/class-accessibility-onetap-settings-options.php:682
+msgid "Adjust the position of widgets to fit your layout preferences."
+msgstr "Pielāgojiet logrīku novietojumu atbilstoši jūsu izkārtojuma vēlmēm."
+
+#: admin/class-accessibility-onetap-settings-options.php:684
+msgid "Widget Position "
+msgstr "Logrīka novietojums "
+
+#: admin/class-accessibility-onetap-settings-options.php:690
+#: admin/class-accessibility-onetap-settings-options.php:742
+#: admin/class-accessibility-onetap-settings-options.php:794
+msgid "Widget Position"
+msgstr "Logrīka novietojums"
+
+#: admin/class-accessibility-onetap-settings-options.php:700
+#: admin/class-accessibility-onetap-settings-options.php:752
+#: admin/class-accessibility-onetap-settings-options.php:804
+msgid "Top right"
+msgstr "Augšā pa labi"
+
+#: admin/class-accessibility-onetap-settings-options.php:701
+#: admin/class-accessibility-onetap-settings-options.php:753
+#: admin/class-accessibility-onetap-settings-options.php:805
+msgid "Top left"
+msgstr "Augšā pa kreisi"
+
+#: admin/class-accessibility-onetap-settings-options.php:702
+#: admin/class-accessibility-onetap-settings-options.php:754
+#: admin/class-accessibility-onetap-settings-options.php:806
+msgid "Middle right"
+msgstr "Vidū pa labi"
+
+#: admin/class-accessibility-onetap-settings-options.php:703
+#: admin/class-accessibility-onetap-settings-options.php:755
+#: admin/class-accessibility-onetap-settings-options.php:807
+msgid "Middle left"
+msgstr "Vidū pa kreisi"
+
+#: admin/class-accessibility-onetap-settings-options.php:704
+#: admin/class-accessibility-onetap-settings-options.php:756
+#: admin/class-accessibility-onetap-settings-options.php:808
+msgid "Bottom right"
+msgstr "Apakšā pa labi"
+
+#: admin/class-accessibility-onetap-settings-options.php:705
+#: admin/class-accessibility-onetap-settings-options.php:757
+#: admin/class-accessibility-onetap-settings-options.php:809
+msgid "Bottom left"
+msgstr "Apakšā pa kreisi"
+
+#: admin/class-accessibility-onetap-settings-options.php:710
+#: admin/class-accessibility-onetap-settings-options.php:762
+#: admin/class-accessibility-onetap-settings-options.php:814
+msgid "Vertical (Default 15px)"
+msgstr "Vertikal (Standard 15px)"
+
+#: admin/class-accessibility-onetap-settings-options.php:726
+#: admin/class-accessibility-onetap-settings-options.php:778
+#: admin/class-accessibility-onetap-settings-options.php:830
+msgid "Horizontal (Default 15px)"
+msgstr "Horizontal (Standard 15px)"
+
+#: admin/class-accessibility-onetap-settings-options.php:863
+msgid "Hide On Desktop"
+msgstr "Slēpt darbvirsmā"
+
+#: admin/class-accessibility-onetap-settings-options.php:864
+msgid "When enabled, the icon will not be displayed on desktop devices."
+msgstr "Kad ieslēgts, ikona netiks rādīta darbvirsmas ierīcēs."
+
+#: admin/class-accessibility-onetap-settings-options.php:879
+msgid "Hide On Tablet"
+msgstr "Slēpt planšetdatorā"
+
+#: admin/class-accessibility-onetap-settings-options.php:880
+msgid "When enabled, the icon will not be displayed on tablet devices."
+msgstr "Kad ieslēgts, ikona netiks rādīta planšetdatoros."
+
+#: admin/class-accessibility-onetap-settings-options.php:895
+msgid "Hide On Mobile"
+msgstr "Slēpt mobilajā"
+
+#: admin/class-accessibility-onetap-settings-options.php:896
+msgid "When enabled, the icon will not be displayed on mobile devices."
+msgstr "Kad ieslēgts, ikona netiks rādīta mobilajās ierīcēs."
+
+#: admin/class-accessibility-onetap-settings-options.php:914
+msgid "General Settings"
+msgstr "Vispārīgie iestatījumi"
+
+#: admin/class-accessibility-onetap-settings-options.php:915
+msgid "Hide \"Powered by OneTap\""
+msgstr "Slēpt \"Powered by OneTap\""
+
+#: admin/class-accessibility-onetap-settings-options.php:916
+msgid ""
+"Remove the \"Powered by OneTap\" text from the Toolbar on the frontend of "
+"your website."
+msgstr ""
+"Noņemt tekstu \"Powered by OneTap\" no rīkjoslas jūsu vietnes priekšpusē."
+
+#: admin/class-accessibility-onetap-settings-options.php:929
+msgid "Button Focus Indicator"
+msgstr "Button-Fokusindikator"
+
+#: admin/class-accessibility-onetap-settings-options.php:930
+msgid ""
+"Show a visible dotted border on the floating toolbar icon image when the "
+"button is focused (e.g. keyboard navigation)."
+msgstr ""
+"Zeigt einen sichtbaren gepunkteten Rand um das schwebende Symbolbild, wenn "
+"der Button fokussiert ist (z. B. Tastaturnavigation)."
+
+#: admin/class-accessibility-onetap-settings-options.php:943
+msgid "Hide Alt Text Feature"
+msgstr "Slēpt alternatīvā teksta funkciju"
+
+#: admin/class-accessibility-onetap-settings-options.php:944
+msgid ""
+"Hide the Alt Text submenu, its navigation link, and the \"Missing Alt-Text\" "
+"dashboard widget."
+msgstr ""
+"Slēpj alternatīvā teksta apakšizvēlni, tās navigācijas saiti un informācijas "
+"paneļa logrīku “Trūkst alternatīvā teksta”."
+
+#: admin/class-accessibility-onetap-settings-options.php:957
+msgid "Open with URL"
+msgstr "Atvērt ar URL"
+
+#: admin/class-accessibility-onetap-settings-options.php:958
+msgid "Open the OneTap Toolbar with URL"
+msgstr "Atvērt OneTap rīkjoslu ar URL"
+
+#: admin/class-accessibility-onetap-settings-options.php:970
+#: admin/class-accessibility-onetap-settings-options.php:975
+#: admin/partials/header.php:105
+msgid "Edit Labels"
+msgstr "Rediģēt etiķetes"
+
+#: admin/class-accessibility-onetap-settings-options.php:971
+msgid "Change module name"
+msgstr "Modulnamen ändern"
+
+#: admin/class-accessibility-onetap-settings-options.php:984
+msgid "Alt-Text AI"
+msgstr "Alt teksta AI"
+
+#: admin/class-accessibility-onetap-settings-options.php:985
+msgid "Generate Alt-Text with Ai"
+msgstr "Ģenerēt Alt tekstu ar AI"
+
+#: admin/class-accessibility-onetap-settings-options.php:986
+msgid "Save hours, boost SEO & Accessibility"
+msgstr "Ietaupiet laiku, uzlabojiet SEO un piekļūstamību"
+
+#: admin/class-accessibility-onetap-settings-options.php:990
+msgid "Start with AltPilot.ai"
+msgstr "Sākt ar AltPilot.ai"
+
+#: admin/class-accessibility-onetap-settings-options.php:999
+msgid "Hide on Specific Pages / Post Types"
+msgstr "Slēpt noteiktās lapās / ierakstu veidos"
+
+#: admin/class-accessibility-onetap-settings-options.php:1000
+msgid "Hide on Specific Pages"
+msgstr "Slēpt noteiktās lapās"
+
+#: admin/class-accessibility-onetap-settings-options.php:1001
+msgid "Select individual pages where the OneTap Toolbar should be hidden."
+msgstr "Atlasiet atsevišķas lapas, kurās OneTap rīkjosla būs paslēpta."
+
+#: admin/class-accessibility-onetap-settings-options.php:1008
+msgid "Select pages..."
+msgstr "Atlasīt lapas..."
+
+#: admin/class-accessibility-onetap-settings-options.php:1009
+msgid "Search pages..."
+msgstr "Meklēt lapas..."
+
+#: admin/class-accessibility-onetap-settings-options.php:1010
+msgid "No pages found"
+msgstr "Lapas nav atrastas"
+
+#: admin/class-accessibility-onetap-settings-options.php:1016
+msgid "Hide on Post Types"
+msgstr "Slēpt ierakstu veidos"
+
+#: admin/class-accessibility-onetap-settings-options.php:1017
+msgid "Hide the toolbar across entire post types at once."
+msgstr "Paslēpiet rīkjoslu uzreiz veselos ierakstu veidos."
+
+#: admin/class-accessibility-onetap-settings-options.php:1024
+msgid "Select post types..."
+msgstr "Atlasīt ierakstu veidus..."
+
+#: admin/class-accessibility-onetap-settings-options.php:1025
+msgid "Search post types..."
+msgstr "Meklēt ierakstu veidus..."
+
+#: admin/class-accessibility-onetap-settings-options.php:1026
+msgid "No post types found"
+msgstr "Ierakstu veidi nav atrasti"
+
+#: admin/class-accessibility-onetap-settings-options.php:1032
+msgid "Hide on Specific Posts"
+msgstr "Slēpt noteiktos ierakstos"
+
+#: admin/class-accessibility-onetap-settings-options.php:1033
+msgid "Select individual posts where the toolbar should be hidden."
+msgstr "Atlasiet atsevišķus ierakstus, kuros rīkjosla būs paslēpta."
+
+#: admin/class-accessibility-onetap-settings-options.php:1040
+msgid "Select posts..."
+msgstr "Atlasīt ierakstus..."
+
+#: admin/class-accessibility-onetap-settings-options.php:1041
+msgid "Search posts..."
+msgstr "Meklēt ierakstus..."
+
+#: admin/class-accessibility-onetap-settings-options.php:1042
+msgid "No posts found"
+msgstr "Ieraksti nav atrasti"
+
+#: admin/class-accessibility-onetap-settings-options.php:1050
+#: admin/class-accessibility-onetap-settings-options.php:1051
+#: admin/class-accessibility-onetap-settings-options.php:1495
+msgid "Accessibility Profiles"
+msgstr "Piekļūstamības profili"
+
+#: admin/class-accessibility-onetap-settings-options.php:1052
+msgid "Ready-to-use accessibility profiles for different user needs."
+msgstr "Lietošanai gatavi piekļūstamības profili dažādām lietotāju vajadzībām."
+
+#: admin/class-accessibility-onetap-settings-options.php:1066
+#: admin/class-accessibility-onetap-settings-options.php:1674
+#: public/class-accessibility-onetap-public.php:6280
+msgid "Content Modules"
+msgstr "Satura moduļi"
+
+#: admin/class-accessibility-onetap-settings-options.php:1067
+#: admin/class-accessibility-onetap-settings-options.php:1690
+#: public/class-accessibility-onetap-public.php:6288
+msgid "Font Size"
+msgstr "Fonta izmērs"
+
+#: admin/class-accessibility-onetap-settings-options.php:1068
+#: admin/class-accessibility-onetap-settings-options.php:1691
+#: admin/class-accessibility-onetap-settings-options.php:1706
+msgid "Easily enlarge text for improved readability and accessibility for all"
+msgstr "Viegli palieliniet tekstu labākai lasāmībai un piekļūstamībai visiem"
+
+#: admin/class-accessibility-onetap-settings-options.php:1081
+#: admin/class-accessibility-onetap-settings-options.php:1765
+#: public/class-accessibility-onetap-public.php:6319
+msgid "Readable Font"
+msgstr "Labi lasāms fonts"
+
+#: admin/class-accessibility-onetap-settings-options.php:1082
+#: admin/class-accessibility-onetap-settings-options.php:1766
+msgid "Switch to a clearer, easy-to-read font for improved text accessibility"
+msgstr ""
+"Pārslēdzieties uz skaidrāku, vieglāk lasāmu fontu, lai uzlabotu teksta "
+"piekļūstamību"
+
+#: admin/class-accessibility-onetap-settings-options.php:1095
+#: admin/class-accessibility-onetap-settings-options.php:1735
+#: public/class-accessibility-onetap-public.php:6327
+msgid "Line Height"
+msgstr "Rindstarpa"
+
+#: admin/class-accessibility-onetap-settings-options.php:1096
+#: admin/class-accessibility-onetap-settings-options.php:1736
+#: admin/class-accessibility-onetap-settings-options.php:1751
+msgid "Adjust line spacing for better readability and improved text clarity"
+msgstr "Pielāgojiet rindstarpu labākai lasāmībai un teksta skaidrībai"
+
+#: admin/class-accessibility-onetap-settings-options.php:1109
+#: admin/class-accessibility-onetap-settings-options.php:1780
+msgid "Big Cursor"
+msgstr "Liels kursors"
+
+#: admin/class-accessibility-onetap-settings-options.php:1110
+#: admin/class-accessibility-onetap-settings-options.php:1781
+msgid ""
+"Enhance visibility with a larger cursor for easier navigation and control"
+msgstr "Uzlabojiet redzamību ar lielāku kursoru ērtākai navigācijai un vadībai"
+
+#: admin/class-accessibility-onetap-settings-options.php:1123
+#: admin/class-accessibility-onetap-settings-options.php:1795
+msgid "Text Magnifier"
+msgstr "Teksta palielinātājs"
+
+#: admin/class-accessibility-onetap-settings-options.php:1124
+#: admin/class-accessibility-onetap-settings-options.php:1796
+msgid "Magnify selected text for enhanced readability and accessibility"
+msgstr "Palieliniet izvēlēto tekstu labākai lasāmībai un piekļūstamībai"
+
+#: admin/class-accessibility-onetap-settings-options.php:1138
+#: admin/class-accessibility-onetap-settings-options.php:1810
+msgid "Dyslexic Font"
+msgstr "Disleksijai paredzēts fonts"
+
+#: admin/class-accessibility-onetap-settings-options.php:1139
+#: admin/class-accessibility-onetap-settings-options.php:1811
+msgid ""
+"Use a specialized font designed to enhance readability for dyslexic users"
+msgstr ""
+"Izmantojiet specializētu fontu, kas veidots lasāmības uzlabošanai "
+"disleksijas gadījumā"
+
+#: admin/class-accessibility-onetap-settings-options.php:1153
+#: admin/class-accessibility-onetap-settings-options.php:1840
+#: public/class-accessibility-onetap-public.php:6372
+msgid "Letter Spacing"
+msgstr "Burtu atstatums"
+
+#: admin/class-accessibility-onetap-settings-options.php:1154
+#: admin/class-accessibility-onetap-settings-options.php:1841
+msgid "Adjust letter spacing for improved readability"
+msgstr "Pielāgojiet burtu atstatumu labākai lasāmībai"
+
+#: admin/class-accessibility-onetap-settings-options.php:1167
+#: admin/class-accessibility-onetap-settings-options.php:1825
+#: public/class-accessibility-onetap-public.php:6392
+msgid "Align Text"
+msgstr "Līdzināt tekstu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1168
+#: admin/class-accessibility-onetap-settings-options.php:1826
+msgid "Adjust text alignment for improved structure and readability"
+msgstr "Pielāgojiet teksta līdzinājumu labākai struktūrai un lasāmībai"
+
+#: admin/class-accessibility-onetap-settings-options.php:1181
+#: admin/class-accessibility-onetap-settings-options.php:1855
+msgid "Cognitive Reading"
+msgstr "Kognitīvā lasīšana"
+
+#: admin/class-accessibility-onetap-settings-options.php:1182
+#: admin/class-accessibility-onetap-settings-options.php:1856
+msgid ""
+"Emphasise the opening of every word so the eye can jump from one to the next"
+msgstr "Izceļ katra vārda sākumu, lai skatiens lēktu no viena vārda uz nākamo"
+
+#: admin/class-accessibility-onetap-settings-options.php:1196
+#: public/class-accessibility-onetap-public.php:6404
+msgid "Font Weight"
+msgstr "Fonta biezums"
+
+#: admin/class-accessibility-onetap-settings-options.php:1197
+#: admin/class-accessibility-onetap-settings-options.php:1871
+msgid "Adjust font weight for improved readability"
+msgstr "Pielāgot fonta biezumu, lai uzlabotu lasāmību"
+
+#: admin/class-accessibility-onetap-settings-options.php:1210
+#: admin/class-accessibility-onetap-settings-options.php:1885
+#: public/class-accessibility-onetap-public.php:6415
+msgid "Color Modules"
+msgstr "Krāsu moduļi"
+
+#: admin/class-accessibility-onetap-settings-options.php:1211
+#: admin/class-accessibility-onetap-settings-options.php:1886
+msgid "Dark Contrast"
+msgstr "Tumšs kontrasts"
+
+#: admin/class-accessibility-onetap-settings-options.php:1212
+#: admin/class-accessibility-onetap-settings-options.php:1887
+msgid "Adjust dark contrast for a more vivid or subdued visual experience"
+msgstr ""
+"Pielāgot krāsu piesātinājumu dzīvākai vai mierīgākai vizuālai pieredzei"
+
+#: admin/class-accessibility-onetap-settings-options.php:1226
+#: admin/class-accessibility-onetap-settings-options.php:1901
+#: public/class-accessibility-onetap-public.php:6427
+msgid "Light Contrast"
+msgstr "Gaišs kontrasts"
+
+#: admin/class-accessibility-onetap-settings-options.php:1227
+#: admin/class-accessibility-onetap-settings-options.php:1902
+msgid "Adjust light contrast for a more vivid or subdued visual experience"
+msgstr ""
+"Pielāgot krāsu piesātinājumu dzīvākai vai mierīgākai vizuālai pieredzei"
+
+#: admin/class-accessibility-onetap-settings-options.php:1240
+#: admin/class-accessibility-onetap-settings-options.php:1916
+#: public/class-accessibility-onetap-public.php:6439
+msgid "High Contrast"
+msgstr "Augsts kontrasts"
+
+#: admin/class-accessibility-onetap-settings-options.php:1241
+#: admin/class-accessibility-onetap-settings-options.php:1917
+msgid "Adjust high contrast for a more vivid or subdued visual experience"
+msgstr ""
+"Pielāgot krāsu piesātinājumu dzīvākai vai mierīgākai vizuālai pieredzei"
+
+#: admin/class-accessibility-onetap-settings-options.php:1254
+#: admin/class-accessibility-onetap-settings-options.php:1931
+#: public/class-accessibility-onetap-public.php:6451
+msgid "Monochrome"
+msgstr "Monohroms"
+
+#: admin/class-accessibility-onetap-settings-options.php:1255
+#: admin/class-accessibility-onetap-settings-options.php:1932
+msgid "Adjust color monochrome for a more vivid or subdued visual experience"
+msgstr ""
+"Pielāgot krāsu piesātinājumu dzīvākai vai mierīgākai vizuālai pieredzei"
+
+#: admin/class-accessibility-onetap-settings-options.php:1268
+#: admin/class-accessibility-onetap-settings-options.php:1946
+msgid "Saturation"
+msgstr "Piesātinājums"
+
+#: admin/class-accessibility-onetap-settings-options.php:1269
+#: admin/class-accessibility-onetap-settings-options.php:1947
+msgid "Adjust color saturation for a more vivid or subdued visual experience"
+msgstr ""
+"Pielāgojiet krāsu piesātinājumu dzīvīgākai vai klusākai vizuālajai pieredzei"
+
+#: admin/class-accessibility-onetap-settings-options.php:1283
+#: admin/class-accessibility-onetap-settings-options.php:1961
+#: public/class-accessibility-onetap-public.php:6461
+msgid "Orientation Modules"
+msgstr "Orientācijas moduļi"
+
+#: admin/class-accessibility-onetap-settings-options.php:1284
+#: admin/class-accessibility-onetap-settings-options.php:1962
+#: public/class-accessibility-onetap-public.php:6473
+msgid "Reading Line"
+msgstr "Lasīšanas līnija"
+
+#: admin/class-accessibility-onetap-settings-options.php:1285
+#: admin/class-accessibility-onetap-settings-options.php:1963
+msgid "Highlight the current line to track reading progress and improve focus"
+msgstr "Izcelt pašreizējo rindu, lai sekotu lasīšanai un uzlabotu fokusu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1298
+#: admin/class-accessibility-onetap-settings-options.php:1977
+#: public/class-accessibility-onetap-public.php:6485
+msgid "Reading Mask"
+msgstr "Lasīšanas maska"
+
+#: admin/class-accessibility-onetap-settings-options.php:1299
+#: admin/class-accessibility-onetap-settings-options.php:1978
+msgid "Use a mask to focus on a specific area of text and reduce distractions"
+msgstr ""
+"Izmantojiet masku, lai fokusētos uz noteiktu teksta apgabalu un mazinātu "
+"traucēkļus"
+
+#: admin/class-accessibility-onetap-settings-options.php:1312
+#: admin/class-accessibility-onetap-settings-options.php:1992
+msgid "Read Page"
+msgstr "Nolasīt lapu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1313
+#: admin/class-accessibility-onetap-settings-options.php:1993
+msgid "Automatically read aloud the page content for hands-free accessibility"
+msgstr "Automātiski nolasīt lapas saturu, ērtākai piekļuvei bez rokām"
+
+#: admin/class-accessibility-onetap-settings-options.php:1327
+#: admin/class-accessibility-onetap-settings-options.php:2007
+msgid "Keyboard Navigation"
+msgstr "Navigācija ar tastatūru"
+
+#: admin/class-accessibility-onetap-settings-options.php:1328
+#: admin/class-accessibility-onetap-settings-options.php:2008
+msgid "Navigate the site using only the keyboard"
+msgstr "Pārvietojieties pa vietni tikai ar tastatūru"
+
+#: admin/class-accessibility-onetap-settings-options.php:1342
+#: admin/class-accessibility-onetap-settings-options.php:2022
+#: public/class-accessibility-onetap-public.php:6497
+msgid "Hide Images"
+msgstr "Slēpt attēlus"
+
+#: admin/class-accessibility-onetap-settings-options.php:1343
+#: admin/class-accessibility-onetap-settings-options.php:2023
+msgid ""
+"Remove distracting images for a cleaner, more focused browsing experience"
+msgstr "Noņemiet traucējošus attēlus tīrākai, koncentrētākai pārlūkošanai"
+
+#: admin/class-accessibility-onetap-settings-options.php:1356
+#: admin/class-accessibility-onetap-settings-options.php:2037
+msgid "Mute Sounds"
+msgstr "Apklusināt skaņas"
+
+#: admin/class-accessibility-onetap-settings-options.php:1357
+#: admin/class-accessibility-onetap-settings-options.php:2038
+msgid "Easily mute website sounds for a distraction-free browsing experience"
+msgstr "Viegli apklusiniet vietnes skaņas nesatraucošai pārlūkošanas pieredzei"
+
+#: admin/class-accessibility-onetap-settings-options.php:1371
+#: admin/class-accessibility-onetap-settings-options.php:2052
+msgid "Highlight Titles"
+msgstr "Izcelt virsrakstus"
+
+#: admin/class-accessibility-onetap-settings-options.php:1372
+#: admin/class-accessibility-onetap-settings-options.php:2053
+msgid "Highlight titles for better recognition"
+msgstr "Izcelt virsrakstus labākai uztverei"
+
+#: admin/class-accessibility-onetap-settings-options.php:1386
+#: admin/class-accessibility-onetap-settings-options.php:2067
+#: public/class-accessibility-onetap-public.php:6510
+msgid "Highlight Content"
+msgstr "Izcelt saturu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1387
+#: admin/class-accessibility-onetap-settings-options.php:2068
+msgid "Highlight elements when hovered over"
+msgstr "Izcelt elementus, uzvedot kursoru"
+
+#: admin/class-accessibility-onetap-settings-options.php:1400
+#: admin/class-accessibility-onetap-settings-options.php:2082
+#: public/class-accessibility-onetap-public.php:6522
+msgid "Stop Animations"
+msgstr "Apturēt animācijas"
+
+#: admin/class-accessibility-onetap-settings-options.php:1401
+#: admin/class-accessibility-onetap-settings-options.php:2083
+msgid "Disable animations to reduce distractions"
+msgstr "Atspējot animācijas, lai mazinātu traucēkļus"
+
+#: admin/class-accessibility-onetap-settings-options.php:1414
+#: admin/class-accessibility-onetap-settings-options.php:1720
+#: public/class-accessibility-onetap-public.php:6534
+msgid "Highlight Links"
+msgstr "Izcelt saites"
+
+#: admin/class-accessibility-onetap-settings-options.php:1415
+#: admin/class-accessibility-onetap-settings-options.php:1721
+msgid ""
+"Easily identify clickable links with visual enhancements for better "
+"navigation"
+msgstr ""
+"Viegli atpazīstiet klikšķināmas saites ar vizuāliem uzlabojumiem labākai "
+"navigācijai"
+
+#: admin/class-accessibility-onetap-settings-options.php:1428
+#: admin/class-accessibility-onetap-settings-options.php:1429
+#: admin/class-accessibility-onetap-settings-options.php:1675
+#: public/class-accessibility-onetap-public.php:6547
+msgid "Skip To Content"
+msgstr "Zum Inhalt springen"
+
+#: admin/class-accessibility-onetap-settings-options.php:1430
+#: admin/class-accessibility-onetap-settings-options.php:1676
+msgid "Let visitors jump to main content, navigation, or footer landmarks."
+msgstr ""
+"Ermöglicht Besuchern, zu Hauptinhalt, Navigation oder Footer-Sprungmarken zu "
+"springen."
+
+#: admin/class-accessibility-onetap-settings-options.php:1446
+#: admin/class-accessibility-onetap-settings-options.php:1448
+msgid "Current language"
+msgstr "Aktuelle Sprache"
+
+#: admin/class-accessibility-onetap-settings-options.php:1464
+msgid "Information"
+msgstr "Informācija"
+
+#: admin/class-accessibility-onetap-settings-options.php:1478
+#: public/class-accessibility-onetap-public.php:6052
+#: public/class-accessibility-onetap-public.php:6108
+msgid "Hide Toolbar"
+msgstr "Slēpt rīkjoslu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1493
+msgid "Accessibility Adjustments"
+msgstr "Piekļūstamības regulējumi"
+
+#: admin/class-accessibility-onetap-settings-options.php:1509
+#: public/class-accessibility-onetap-public.php:6117
+msgid "Select your accessibility profile"
+msgstr "Izvēlieties savu piekļūstamības profilu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1524
+#: public/class-accessibility-onetap-public.php:6128
+#: public/class-accessibility-onetap-public.php:6149
+msgid "Vision Impaired Mode"
+msgstr "Redzes traucējumu režīms"
+
+#: admin/class-accessibility-onetap-settings-options.php:1539
+#: public/class-accessibility-onetap-public.php:6133
+msgid "Enhances website's visuals"
+msgstr "Uzlabo vietnes vizuālos elementus"
+
+#: admin/class-accessibility-onetap-settings-options.php:1554
+#: public/class-accessibility-onetap-public.php:6164
+#: public/class-accessibility-onetap-public.php:6179
+msgid "Seizure Safe Profile"
+msgstr "Lēkmes drošs profils"
+
+#: admin/class-accessibility-onetap-settings-options.php:1569
+#: public/class-accessibility-onetap-public.php:6169
+msgid "Clear flashes & reduces color"
+msgstr "Notīra mirgojumus un samazina krāsas"
+
+#: admin/class-accessibility-onetap-settings-options.php:1584
+#: public/class-accessibility-onetap-public.php:6194
+#: public/class-accessibility-onetap-public.php:6209
+msgid "ADHD Friendly Mode"
+msgstr "ADHD draudzīgs režīms"
+
+#: admin/class-accessibility-onetap-settings-options.php:1599
+#: public/class-accessibility-onetap-public.php:6199
+msgid "Focused browsing, distraction-free"
+msgstr "Koncentrēta pārlūkošana, bez novēršanas"
+
+#: admin/class-accessibility-onetap-settings-options.php:1614
+#: public/class-accessibility-onetap-public.php:6224
+#: public/class-accessibility-onetap-public.php:6239
+msgid "Blindness Mode"
+msgstr "Akluma režīms"
+
+#: admin/class-accessibility-onetap-settings-options.php:1629
+#: public/class-accessibility-onetap-public.php:6229
+msgid "Reduces distractions, improves focus"
+msgstr "Samazina novēršanu, uzlabo fokusu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1644
+#: public/class-accessibility-onetap-public.php:6254
+#: public/class-accessibility-onetap-public.php:6269
+msgid "Epilepsy Safe Mode"
+msgstr "Epilepsijas drošs režīms"
+
+#: admin/class-accessibility-onetap-settings-options.php:1659
+#: public/class-accessibility-onetap-public.php:6259
+msgid "Dims colors and stops blinking"
+msgstr "Piemācina krāsas un aptur mirgošanu"
+
+#: admin/class-accessibility-onetap-settings-options.php:1705
+msgid "Font Size (Default)"
+msgstr "Fonta izmērs"
+
+#: admin/class-accessibility-onetap-settings-options.php:1750
+msgid "Line Height (Default)"
+msgstr "Rindas augstums"
+
+#: admin/class-accessibility-onetap-settings-options.php:1870
+msgid "Font weight"
+msgstr "Fonta biezums"
+
+#: admin/class-accessibility-onetap-settings-options.php:2099
+msgid "Edit Alt Text"
+msgstr "Rediģēt alt tekstu"
+
+#: admin/partials/accessibility-status.php:66
+msgid "Show Accessibility Statement"
+msgstr "Rādīt piekļūstamības paziņojumu"
+
+#: admin/partials/accessibility-status.php:75
+msgid "Statement Shortcode"
+msgstr "Paziņojuma īskods"
+
+#: admin/partials/accessibility-status.php:84
+msgid "Select Language"
+msgstr "Izvēlēties valodu"
+
+#: admin/partials/accessibility-status.php:236
+msgid "Company Name"
+msgstr "Uzņēmuma nosaukums"
+
+#: admin/partials/accessibility-status.php:237
+msgid "Company Inc."
+msgstr "Company Inc."
+
+#: admin/partials/accessibility-status.php:242
+msgid "Business E-mail"
+msgstr "Uzņēmuma e-pasts"
+
+#: admin/partials/accessibility-status.php:243
+msgid "info@company.com"
+msgstr "info@company.com"
+
+#: admin/partials/accessibility-status.php:248
+msgid "Website"
+msgstr "Vietne"
+
+#: admin/partials/accessibility-status.php:250
+msgid "https://"
+msgstr "https://"
+
+#: admin/partials/accessibility-status.php:252
+msgid "www.company.com"
+msgstr "www.company.com"
+
+#: admin/partials/accessibility-status.php:260
+msgid ""
+"I confirm that the generated accessibility status is based on my own "
+"assessment. The provider of this generator assumes no liability for its "
+"accuracy or compliance."
+msgstr ""
+"Apstiprinu, ka ģenerētā piekļūstamības informācija balstās uz manu paša "
+"novērtējumu. Šī ģeneratora nodrošinātājs neuzņemas atbildību par tās "
+"precizitāti vai atbilstību."
+
+#: admin/partials/accessibility-status.php:276
+msgid "Generate Text"
+msgstr "Ģenerēt tekstu"
+
+#: admin/partials/accessibility-status.php:280
+msgid ""
+"Please note: Generating a new statement will automatically overwrite the "
+"previous version."
+msgstr ""
+"Lūdzu, ņemiet vērā: ģenerējot jaunu paziņojumu, iepriekšējā versija tiks "
+"automātiski pārrakstīta."
+
+#: admin/partials/accessibility-status.php:1763
+msgid "Generate Accessibility Status"
+msgstr "Ģenerēt piekļūstamības statusu"
+
+#: admin/partials/accessibility-status.php:1766
+msgid ""
+"You can edit or insert a Statement as needed. Click \"Save settings\" to "
+"save your changes."
+msgstr ""
+"Varat rediģēt vai ievietot paziņojumu pēc vajadzības. Noklikšķiniet uz "
+"\"Saglabāt iestatījumus\", lai saglabātu izmaiņas."
+
+#: admin/partials/alt-text.php:37
+msgid "Save hours"
+msgstr "Ietaupiet stundas"
+
+#: admin/partials/alt-text.php:38
+msgid "and generate your Alt-text with AltPilot.ai."
+msgstr "un ģenerējiet savu Alt tekstu ar AltPilot.ai."
+
+#: admin/partials/alt-text.php:39
+msgid "Try 25 Images for Free"
+msgstr "Izmēģiniet 25 attēlus bez maksas"
+
+#: admin/partials/footer.php:17
+msgid "If you're enjoying OneTap, we'd really appreciate a quick "
+msgstr "Ja jums patīk OneTap, mēs ļoti novērtētu īsu "
+
+#: admin/partials/footer.php:17
+msgid " review – it means a lot to us. "
+msgstr " atsauksmi – tas mums ļoti nozīmē. "
+
+#: admin/partials/general-settings.php:41 admin/partials/modules.php:41
+msgid "Banner Bottom"
+msgstr "Banner unten"
+
+#: admin/partials/header.php:28
+msgid "Get Text-to-Speech, Keyboard Navigation, Dyslexic Font"
+msgstr ""
+"Iegūstiet teksta pārveidi runā, navigāciju ar tastatūru un disleksijas fontu"
+
+#: admin/partials/header.php:35
+msgid "Dismiss banner"
+msgstr "Aizvērt reklāmkarogu"
+
+#: admin/partials/header.php:51
+msgid "Support"
+msgstr "Atbalsts"
+
+#: admin/partials/header.php:111
+msgid "Save changes"
+msgstr "Saglabāt izmaiņas"
+
+#: admin/partials/module-labels.php:291
+msgid "You’re currently editing"
+msgstr "Sie bearbeiten gerade"
+
+#: admin/partials/module-labels.php:293
+msgid "labels."
+msgstr "Labels."
+
+#: admin/partials/module-labels.php:294
+msgid "Choose another language to edit its translations."
+msgstr "Wählen Sie eine andere Sprache, um deren Übersetzungen zu bearbeiten."
+
+#: admin/partials/module-labels.php:299
+msgid "Change Language"
+msgstr "Sprache ändern"
+
+#: admin/partials/settings.php:23
+msgid "Live Preview"
+msgstr "Tiešais priekšskatījums"
+
+#: public/class-accessibility-onetap-public.php:5652
+#: public/class-accessibility-onetap-public.php:6012
+msgid "Accessibility  Adjustments"
+msgstr "Piekļūstamības iestatījumi"
+
+#: public/class-accessibility-onetap-public.php:5704
+msgid "United States"
+msgstr "Amerikas Savienotās Valstis"
+
+#: public/class-accessibility-onetap-public.php:5709
+msgid "Germany"
+msgstr "Vācija"
+
+#: public/class-accessibility-onetap-public.php:5714
+msgid "Spain"
+msgstr "Spānija"
+
+#: public/class-accessibility-onetap-public.php:5719
+msgid "France"
+msgstr "Francija"
+
+#: public/class-accessibility-onetap-public.php:5724
+msgid "Italy"
+msgstr "Itālija"
+
+#: public/class-accessibility-onetap-public.php:5729
+msgid "Poland"
+msgstr "Polija"
+
+#: public/class-accessibility-onetap-public.php:5734
+msgid "Sweden"
+msgstr "Zviedrija"
+
+#: public/class-accessibility-onetap-public.php:5739
+msgid "Finland"
+msgstr "Somija"
+
+#: public/class-accessibility-onetap-public.php:5744
+msgid "Portugal"
+msgstr "Portugāle"
+
+#: public/class-accessibility-onetap-public.php:5749
+msgid "Romania"
+msgstr "Rumānija"
+
+#: public/class-accessibility-onetap-public.php:5754
+msgid "Slovenia"
+msgstr "Slovēnija"
+
+#: public/class-accessibility-onetap-public.php:5759
+msgid "Slovakia"
+msgstr "Slovākija"
+
+#: public/class-accessibility-onetap-public.php:5764
+msgid "Netherlands"
+msgstr "Nīderlande"
+
+#: public/class-accessibility-onetap-public.php:5769
+msgid "Denmark"
+msgstr "Dānija"
+
+#: public/class-accessibility-onetap-public.php:5774
+msgid "Greece"
+msgstr "Grieķija"
+
+#: public/class-accessibility-onetap-public.php:5779
+msgid "Czechia"
+msgstr "Čehija"
+
+#: public/class-accessibility-onetap-public.php:5784
+msgid "Hungary"
+msgstr "Ungārija"
+
+#: public/class-accessibility-onetap-public.php:5789
+msgid "Lithuania"
+msgstr "Lietuva"
+
+#: public/class-accessibility-onetap-public.php:5794
+msgid "Latvia"
+msgstr "Latvija"
+
+#: public/class-accessibility-onetap-public.php:5799
+msgid "Estonia"
+msgstr "Igaunija"
+
+#: public/class-accessibility-onetap-public.php:5804
+msgid "Croatia"
+msgstr "Horvātija"
+
+#: public/class-accessibility-onetap-public.php:5809
+msgid "Ireland"
+msgstr "Īrija"
+
+#: public/class-accessibility-onetap-public.php:5814
+msgid "Bulgaria"
+msgstr "Bulgārija"
+
+#: public/class-accessibility-onetap-public.php:5819
+msgid "Norway"
+msgstr "Norvēģija"
+
+#: public/class-accessibility-onetap-public.php:5824
+msgid "Türkiye"
+msgstr "Turcija"
+
+#: public/class-accessibility-onetap-public.php:5829
+msgid "Indonesia"
+msgstr "Indonēzija"
+
+#: public/class-accessibility-onetap-public.php:5834
+msgid "Brazil"
+msgstr "Brazīlija"
+
+#: public/class-accessibility-onetap-public.php:5839
+msgid "Japan"
+msgstr "Japāna"
+
+#: public/class-accessibility-onetap-public.php:5844
+msgid "South Korea"
+msgstr "Dienvidkoreja"
+
+#: public/class-accessibility-onetap-public.php:5849
+msgid "China"
+msgstr "Ķīna"
+
+#: public/class-accessibility-onetap-public.php:5854
+msgid "United Arab Emirates"
+msgstr "Apvienotie Arābu Emirāti"
+
+#: public/class-accessibility-onetap-public.php:5859
+msgid "Russia"
+msgstr "Krievija"
+
+#: public/class-accessibility-onetap-public.php:5864
+msgid "India"
+msgstr "Indija"
+
+#: public/class-accessibility-onetap-public.php:5869
+msgid "Ukraine"
+msgstr "Ukraina"
+
+#: public/class-accessibility-onetap-public.php:5874
+msgid "Serbia"
+msgstr "Serbija"
+
+#: public/class-accessibility-onetap-public.php:5879
+msgid "United Kingdom"
+msgstr "Apvienotā Karaliste"
+
+#: public/class-accessibility-onetap-public.php:5884
+msgid "Iran"
+msgstr "Irāna"
+
+#: public/class-accessibility-onetap-public.php:5889
+msgid "Israel"
+msgstr "Izraēla"
+
+#: public/class-accessibility-onetap-public.php:5894
+msgid "North Macedonia"
+msgstr "Ziemeļmaķedonija"
+
+#: public/class-accessibility-onetap-public.php:5899
+msgid "Thailand"
+msgstr "Taizeme"
+
+#: public/class-accessibility-onetap-public.php:5904
+msgid "Vietnam"
+msgstr "Vjetnama"
+
+#: public/class-accessibility-onetap-public.php:5909
+msgid "Bangladesh"
+msgstr "Bangladeša"
+
+#: public/class-accessibility-onetap-public.php:5914
+msgid "Philippines"
+msgstr "Filipīnas"
+
+#: public/class-accessibility-onetap-public.php:5919
+msgid "Pakistan"
+msgstr "Pakistāna"
+
+#: public/class-accessibility-onetap-public.php:5999
+msgid "Close"
+msgstr "Aizvērt"
+
+#: public/class-accessibility-onetap-public.php:6029
+msgid "Powered by"
+msgstr "Darbojas ar"
+
+#: public/class-accessibility-onetap-public.php:6064
+msgid "Back"
+msgstr "Atpakaļ"
+
+#: public/class-accessibility-onetap-public.php:6080
+msgid "How long do you want to hide the toolbar?"
+msgstr "Cik ilgi vēlaties paslēpt piekļūstamības rīkjoslu?"
+
+#: public/class-accessibility-onetap-public.php:6084
+msgid "Hide Toolbar Duration"
+msgstr "Rīkjoslas slēpšanas ilgums"
+
+#: public/class-accessibility-onetap-public.php:6088
+msgid "Only for this session"
+msgstr "Tikai šai sesijai"
+
+#: public/class-accessibility-onetap-public.php:6095
+msgid "24 hours"
+msgstr "24 stundas"
+
+#: public/class-accessibility-onetap-public.php:6102
+msgid "A Week"
+msgstr "Nedēļu"
+
+#: public/class-accessibility-onetap-public.php:6107
+msgid "Not Now"
+msgstr "Ne tagad"
+
+#: public/class-accessibility-onetap-public.php:6290
+msgid "Increase Font Size"
+msgstr "Fonta izmērs"
+
+#: public/class-accessibility-onetap-public.php:6291
+#: public/class-accessibility-onetap-public.php:6330
+msgid "+"
+msgstr "+"
+
+#: public/class-accessibility-onetap-public.php:6296
+msgid "Decrease Font Size"
+msgstr "Fonta izmērs"
+
+#: public/class-accessibility-onetap-public.php:6297
+#: public/class-accessibility-onetap-public.php:6336
+msgid "-"
+msgstr "-"
+
+#: public/class-accessibility-onetap-public.php:6329
+msgid "Increase Line Height"
+msgstr "Rindas augstums"
+
+#: public/class-accessibility-onetap-public.php:6335
+msgid "Decrease Line Height"
+msgstr "Rindas augstums"
+
+#: public/class-accessibility-onetap-public.php:6358
+msgid "Cursor"
+msgstr "Kursors"
+
+#: public/class-accessibility-onetap-public.php:6550
+msgid "Choose..."
+msgstr "Auswählen..."
+
+#: public/class-accessibility-onetap-public.php:6551
+msgid "Main Content"
+msgstr "Hauptinhalt"
+
+#: public/class-accessibility-onetap-public.php:6552
+msgid "Navigation"
+msgstr "Navigation"
+
+#: public/class-accessibility-onetap-public.php:6553
+msgid "Footer"
+msgstr "Fußzeile"
+
+#: public/class-accessibility-onetap-public.php:6562
+msgid "Reset Settings"
+msgstr "Atiestatīt iestatījumus"
+
+#~ msgid ""
+#~ "Hey!\n"
+#~ "\t\t\t\t\tWe’re happy that you’re using OneTap. We'd like to take this "
+#~ "opportunity to kindly ask for a 5-star rating on WordPress."
+#~ msgstr ""
+#~ "Sveiki!\n"
+#~ "\t\t\t\t\tMēs priecājamies, ka izmantojat OneTap. Mēs vēlētos izmantot šo "
+#~ "iespēju un laipni palūgt 5 zvaigžņu vērtējumu WordPress."
+
+#~ msgid "It would mean a lot to us."
+#~ msgstr "Tas mums ļoti nozīmētu."
+
+#~ msgid "Ok, you deserve it"
+#~ msgstr "Labi, jūs to esat pelnījuši"
+
+#~ msgid "Already did"
+#~ msgstr "Jau izdarīju"
+
+#~ msgid "No, it’s not  good enough"
+#~ msgstr "Nē, tas nav pietiekami labi"
+
+#~ msgid "Hey! We’re happy that you’re using OneTap!"
+#~ msgstr "Sveiki! Mēs priecājamies, ka izmantojat OneTap!"
+
+#~ msgid ""
+#~ "If OneTap helped you make your site more accessible, we’d truly "
+#~ "appreciate a quick review – a good rating would mean a lot to us ❤️"
+#~ msgstr ""
+#~ "Ja OneTap palīdzēja padarīt jūsu vietni piekļūstamāku, mēs ļoti novērtētu "
+#~ "īsu atsauksmi – labs vērtējums mums daudz nozīmētu ❤️"
+
+#~ msgid "No, it’s not good enough"
+#~ msgstr "Nē, tas nav pietiekami labi"
+
+#~ msgid "Edit Module Labels"
+#~ msgstr "Rediģēt moduļu etiķetes"
+
+#~ msgid "English"
+#~ msgstr "English"
+
+#~ msgid "Deutsch"
+#~ msgstr "Deutsch"
+
+#~ msgid "Español"
+#~ msgstr "Español"
+
+#~ msgid "Français"
+#~ msgstr "Français"
+
+#~ msgid "Italiano"
+#~ msgstr "Italiano"
+
+#~ msgid "Polski"
+#~ msgstr "Polski"
+
+#~ msgid "Svenska"
+#~ msgstr "Svenska"
+
+#~ msgid "Suomi"
+#~ msgstr "Suomi"
+
+#~ msgid "Português"
+#~ msgstr "Português"
+
+#~ msgid "Română"
+#~ msgstr "Română"
+
+#~ msgid "Slovenščina"
+#~ msgstr "Slovenščina"
+
+#~ msgid "Slovenčina"
+#~ msgstr "Slovenčina"
+
+#~ msgid "Nederlands"
+#~ msgstr "Nederlands"
+
+#~ msgid "Dansk"
+#~ msgstr "Dansk"
+
+#~ msgid "Ελληνικά"
+#~ msgstr "Ελληνικά"
+
+#~ msgid "Čeština"
+#~ msgstr "Čeština"
+
+#~ msgid "Magyar"
+#~ msgstr "Magyar"
+
+#~ msgid "Lietuvių"
+#~ msgstr "Lietuvių"
+
+#~ msgid "Latviešu"
+#~ msgstr "Latviešu"
+
+#~ msgid "Eesti"
+#~ msgstr "Eesti"
+
+#~ msgid "Hrvatski"
+#~ msgstr "Hrvatski"
+
+#~ msgid "Gaeilge"
+#~ msgstr "Gaeilge"
+
+#~ msgid "Български"
+#~ msgstr "Български"
+
+#~ msgid "Norsk"
+#~ msgstr "Norsk"
+
+#~ msgid "Türkçe"
+#~ msgstr "Türkçe"
+
+#~ msgid "Bahasa Indonesia"
+#~ msgstr "Bahasa Indonesia"
+
+#~ msgid "Português (Brasil)"
+#~ msgstr "Português (Brasil)"
+
+#~ msgid "日本語"
+#~ msgstr "日本語"
+
+#~ msgid "한국어"
+#~ msgstr "한국어"
+
+#~ msgid "简体中文"
+#~ msgstr "简体中文"
+
+#~ msgid "العربية"
+#~ msgstr "العربية"
+
+#~ msgid "Русский"
+#~ msgstr "Русский"
+
+#~ msgid "हिन्दी"
+#~ msgstr "हिन्दी"
+
+#~ msgid "Українська"
+#~ msgstr "Українська"
+
+#~ msgid "Srpski"
+#~ msgstr "Srpski"
+
+#~ msgid "English (UK)"
+#~ msgstr "Englisch (UK)"
+
+#~ msgid "ایران"
+#~ msgstr "ایران"
+
+#~ msgid "ישראל"
+#~ msgstr "ישראל"
+
+#~ msgid "Македонија"
+#~ msgstr "Македонија"
+
+#~ msgid "ประเทศไทย"
+#~ msgstr "ประเทศไทย"
+
+#~ msgid "Việt Nam"
+#~ msgstr "Việt Nam"
+
+#~ msgid "icon drop down menu"
+#~ msgstr "ikonas nolaižamā izvēlne"
+
+#~ msgid "Vertical (Default 20px)"
+#~ msgstr "Vertikāli (noklusējums 20px)"
+
+#~ msgid "Horizontal (Default 20px)"
+#~ msgstr "Horizontāli (noklusējums 20px)"
+
+#~ msgid "Bigger Text"
+#~ msgstr "Lielāks teksts"
+
+#~ msgid "Text Align"
+#~ msgstr "Teksta līdzināšana"
+
+#~ msgid "Invert Colors"
+#~ msgstr "Invertēt krāsas"
+
+#~ msgid "Swap text and background colors for better contrast and readability"
+#~ msgstr "Mainiet teksta un fona krāsas labākam kontrastam un lasāmībai"
+
+#~ msgid "Brightness"
+#~ msgstr "Spilgtums"
+
+#~ msgid "Adjust screen brightness to reduce glare and enhance text visibility"
+#~ msgstr ""
+#~ "Pielāgojiet ekrāna spilgtumu, lai mazinātu atspīdumu un uzlabotu teksta "
+#~ "redzamību"
+
+#~ msgid "Contrast"
+#~ msgstr "Kontrasts"
+
+#~ msgid "Fine-tune color contrast for clearer text and improved readability"
+#~ msgstr ""
+#~ "Precīzi pielāgojiet krāsu kontrastu skaidrākam tekstam un labākai "
+#~ "lasāmībai"
+
+#~ msgid "Grayscale"
+#~ msgstr "Pelēktoņu režīms"
+
+#~ msgid ""
+#~ "Convert display to black and white for reduced visual clutter and better "
+#~ "focus"
+#~ msgstr ""
+#~ "Pārslēdziet attēlojumu uz melnbaltu, lai mazinātu vizuālo troksni un "
+#~ "uzlabotu koncentrēšanos"
+
+#~ msgid "Highlight All"
+#~ msgstr "Izcelt visu"
+
+#~ msgid "Documentation"
+#~ msgstr "Dokumentācija"
+
+#~ msgid "Currently editing"
+#~ msgstr "Pašlaik rediģējat"
+
+#~ msgid "labels. Change the language to edit others."
+#~ msgstr "etiķetes. Mainiet valodu, lai rediģētu citas."
+
+#~ msgid "How long do you want to hide the accessibility toolbar?"
+#~ msgstr "Cik ilgi vēlaties slēpt piekļūstamības rīkjoslu?"
+
+#~ msgid "Colors"
+#~ msgstr "Krāsas"
+
+#~ msgid "Orientation"
+#~ msgstr "Orientācija"
+
+#~ msgid "Highlight Al"
+#~ msgstr "Izcelt Al"
+
+#~ msgid "Version "
+#~ msgstr "Versija "
+
+#: admin/partials/accessibility-status.php:287
+msgid "Optional: If you have your own page for the statement, you can add this shortcode there. The statement is then shown on that page instead of in the toolbar. To do this, simply turn off the switch above."
+msgstr "Neobligāti: ja jums ir sava lapa paziņojumam, varat tajā ievietot šo īskodu. Tad paziņojums tiks rādīts šajā lapā, nevis rīkjoslā. Lai to izdarītu, vienkārši izslēdziet augstāk esošo slēdzi."

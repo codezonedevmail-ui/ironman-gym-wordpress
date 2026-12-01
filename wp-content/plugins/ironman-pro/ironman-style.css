@@ -1,0 +1,406 @@
+/* =========================================================
+   ADMIN PANELI, RANDEVULARIM & BMI KILIT STILLERI (DARK)
+   ========================================================= */
+.im-wrap {
+  background: radial-gradient(circle at 18% 10%, rgba(198,255,0,0.09), transparent 40%),
+              radial-gradient(circle at 85% 80%, rgba(198,255,0,0.06), transparent 45%),
+              #080A0D;
+  color: #F3F5F8;
+  font-family: 'Outfit', sans-serif;
+  padding: 55px 24px 90px;
+  min-height: 70vh;
+}
+.im-container { max-width: 1280px; margin: 0 auto; }
+.im-header { text-align: center; max-width: 780px; margin: 0 auto 42px; }
+.im-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 7px 16px; border-radius: 999px;
+  background: rgba(198,255,0,0.1); border: 1px solid rgba(198,255,0,0.38);
+  color: #C6FF00; font-size: 12.5px; font-weight: 800; letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+.im-header h1 { font-size: clamp(32px, 4.5vw, 52px); font-weight: 900; margin: 0 0 12px; color: #FFFFFF; line-height: 1.08; }
+.im-neon { color: #C6FF00; text-shadow: 0 0 22px rgba(198,255,0,0.32); }
+.im-header p { color: #9AA4B2; font-size: 16px; line-height: 1.65; margin: 0; }
+
+.im-notice {
+  background: rgba(198,255,0,0.12); border: 1px solid #C6FF00;
+  color: #FFFFFF; padding: 14px 20px; border-radius: 14px;
+  font-weight: 700; margin-bottom: 26px; text-align: center;
+}
+
+.im-kpi-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-bottom: 34px; }
+.im-kpi-grid.im-kpi-3 { grid-template-columns: repeat(3, 1fr); max-width: 780px; margin: 0 auto 38px; }
+.im-kpi-card {
+  background: linear-gradient(155deg, #131822, #0C0F15);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 18px; padding: 22px 16px; text-align: center;
+}
+.im-kpi-num { font-size: 34px; font-weight: 900; color: #C6FF00; line-height: 1.1; }
+.im-num-warn { color: #FBBF24; }
+.im-num-danger { color: #F87171; }
+.im-num-info { color: #38BDF8; }
+.im-kpi-lbl { font-size: 13px; color: #9AA4B2; margin-top: 6px; font-weight: 700; }
+
+.im-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+.im-tab-btn {
+  background: #12161E !important; color: #D1D5DB !important;
+  border: 1px solid rgba(255,255,255,0.14) !important;
+  padding: 11px 22px !important; border-radius: 12px !important;
+  font-size: 14px !important; font-weight: 800 !important; cursor: pointer;
+}
+.im-tab-btn.active {
+  background: #C6FF00 !important; color: #080A0D !important;
+  border-color: #C6FF00 !important;
+  box-shadow: 0 0 18px rgba(198,255,0,0.3);
+}
+.im-tab-pane { display: none; }
+.im-tab-pane.active { display: block; }
+
+.im-toolbar {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 14px; margin-bottom: 18px;
+}
+.im-filter-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.im-filter-pill {
+  background: #0F131B !important; color: #CBD5E1 !important;
+  border: 1px solid rgba(255,255,255,0.12) !important;
+  padding: 8px 16px !important; border-radius: 999px !important;
+  font-size: 13px !important; font-weight: 700 !important; cursor: pointer;
+}
+.im-filter-pill.active {
+  background: #C6FF00 !important; color: #080A0D !important; border-color: #C6FF00 !important;
+}
+.im-search-input {
+  min-width: 280px; padding: 10px 16px !important; border-radius: 12px !important;
+  background: #0B0E14 !important; color: #FFFFFF !important;
+  border: 1px solid rgba(255,255,255,0.16) !important; font-size: 14px !important;
+}
+
+.im-table-wrap {
+  overflow-x: auto; border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1); background: #10141C;
+}
+.im-table { width: 100%; border-collapse: collapse; min-width: 860px; }
+.im-table th {
+  background: rgba(198,255,0,0.1); color: #C6FF00;
+  text-align: left; padding: 15px 16px; font-size: 12.5px;
+  text-transform: uppercase; letter-spacing: 0.7px;
+  border-bottom: 1px solid rgba(198,255,0,0.25);
+}
+.im-table td {
+  padding: 14px 16px; border-bottom: 1px solid rgba(255,255,255,0.06);
+  color: #E5E7EB; font-size: 14px; vertical-align: middle;
+}
+.im-table tr.im-hidden { display: none; }
+.im-cell-main { font-weight: 700; color: #FFFFFF; }
+.im-cell-sub { font-size: 12.5px; color: #9AA4B2; }
+.im-empty { padding: 48px 24px; text-align: center; color: #9AA4B2; font-size: 16px; }
+
+.im-status {
+  display: inline-block; padding: 5px 12px; border-radius: 999px;
+  font-size: 12px; font-weight: 800; white-space: nowrap;
+}
+.im-st-confirmed { background: rgba(198,255,0,0.16); color: #C6FF00; border: 1px solid rgba(198,255,0,0.4); }
+.im-st-pending { background: rgba(251,191,36,0.15); color: #FBBF24; border: 1px solid rgba(251,191,36,0.4); }
+.im-st-cancelled { background: rgba(248,113,113,0.15); color: #F87171; border: 1px solid rgba(248,113,113,0.4); }
+.im-st-reservation { background: rgba(56,189,248,0.15); color: #38BDF8; border: 1px solid rgba(56,189,248,0.4); }
+
+.im-action-form { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.im-act-btn {
+  padding: 6px 10px !important; border-radius: 8px !important;
+  font-size: 12px !important; font-weight: 800 !important;
+  cursor: pointer; border: none !important; line-height: 1.2 !important;
+}
+.im-act-ok { background: #C6FF00 !important; color: #080A0D !important; }
+.im-act-wait { background: rgba(251,191,36,0.2) !important; color: #FBBF24 !important; }
+.im-act-no { background: rgba(248,113,113,0.2) !important; color: #F87171 !important; }
+.im-act-del { background: rgba(255,255,255,0.08) !important; color: #CBD5E1 !important; }
+
+/* Lock Card & Member Bookings */
+.im-lock-card {
+  max-width: 640px; margin: 30px auto; text-align: center;
+  background: linear-gradient(160deg, #131822, #0B0E14);
+  border: 1.5px solid rgba(198,255,0,0.35);
+  border-radius: 24px; padding: 44px 32px;
+  box-shadow: 0 22px 60px rgba(0,0,0,0.65);
+}
+.im-lock-icon { font-size: 46px; margin-bottom: 12px; }
+.im-lock-card h2 { font-size: 28px; font-weight: 900; margin: 0 0 12px; color: #FFFFFF; }
+.im-lock-card p { color: #9AA4B2; font-size: 15.5px; line-height: 1.65; margin: 0 0 26px; }
+.im-lock-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+.im-btn {
+  display: inline-block; padding: 13px 26px; border-radius: 12px;
+  font-weight: 800; font-size: 14px; text-decoration: none !important;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.im-btn-neon { background: #C6FF00 !important; color: #080A0D !important; box-shadow: 0 0 20px rgba(198,255,0,0.28); }
+.im-btn-neon:hover { transform: translateY(-2px); box-shadow: 0 0 32px rgba(198,255,0,0.5); }
+.im-btn-ghost { background: rgba(255,255,255,0.05) !important; color: #FFFFFF !important; border: 1px solid rgba(255,255,255,0.2) !important; }
+.im-btn-ghost:hover { border-color: #C6FF00 !important; color: #C6FF00 !important; }
+
+.im-booking-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.im-booking-card {
+  background: linear-gradient(155deg, #131822, #0C0F15);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 20px; padding: 24px;
+}
+.im-bk-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.im-bk-id { font-size: 12.5px; color: #9AA4B2; font-weight: 700; }
+.im-booking-card h3 { font-size: 20px; font-weight: 800; color: #FFFFFF; margin: 0 0 16px; }
+.im-bk-meta { display: grid; gap: 9px; font-size: 14px; }
+.im-bk-meta > div {
+  display: flex; justify-content: space-between; padding-bottom: 7px;
+  border-bottom: 1px solid rgba(255,255,255,0.06); color: #9AA4B2;
+}
+.im-bk-meta strong { color: #FFFFFF; }
+
+/* BMI Lock Overlay & Welcome Bar */
+.pt-calc-res.im-bmi-locked { position: relative !important; overflow: hidden !important; }
+.pt-calc-res.im-bmi-locked > *:not(.im-bmi-overlay) { filter: blur(7px); opacity: 0.25; user-select: none; pointer-events: none; }
+.im-bmi-overlay {
+  position: absolute; inset: 0; z-index: 10;
+  background: rgba(8,10,13,0.88); backdrop-filter: blur(4px);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 24px; border-radius: 18px;
+}
+.im-bmi-overlay.im-pulse { box-shadow: inset 0 0 0 2px #C6FF00; }
+.im-bmi-overlay h4 { color: #C6FF00 !important; font-size: 20px; font-weight: 900; margin: 8px 0 8px; }
+.im-bmi-overlay p { color: #D1D5DB; font-size: 14px; line-height: 1.55; margin: 0 0 18px; max-width: 340px; }
+
+.im-member-bar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+  background: rgba(198,255,0,0.1); border: 1px solid rgba(198,255,0,0.38);
+  border-radius: 16px; padding: 14px 22px; margin-bottom: 20px;
+  color: #E5E7EB; font-size: 14.5px;
+}
+.im-member-bar strong { color: #C6FF00; }
+
+/* =========================================================
+   FLOATING ACIK / KOYU MOD BUTONU (SOL ALT)
+   ========================================================= */
+.im-theme-toggle {
+  position: fixed !important;
+  left: 22px !important;
+  bottom: 22px !important;
+  z-index: 99999 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  padding: 11px 18px !important;
+  border-radius: 999px !important;
+  background: #141923 !important;
+  color: #C6FF00 !important;
+  border: 1.5px solid rgba(198,255,0,0.55) !important;
+  font-family: 'Outfit', sans-serif !important;
+  font-size: 13.5px !important;
+  font-weight: 800 !important;
+  cursor: pointer !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.55) !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+}
+.im-theme-toggle:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 12px 35px rgba(198,255,0,0.3) !important;
+}
+
+/* =========================================================
+   ACIK MOD (LIGHT MODE) — TUM SITE ICIN TEMIZ VE OKUNAKLI
+   ========================================================= */
+html.im-light-mode,
+html.im-light-mode body,
+html.im-light-mode #page,
+html.im-light-mode .site-content,
+html.im-light-mode .ast-separate-container,
+html.im-light-mode .ast-plain-container,
+html.im-light-mode .pf-wrap,
+html.im-light-mode .pt-page,
+html.im-light-mode .tr-page,
+html.im-light-mode .sl-page,
+html.im-light-mode .ts-page,
+html.im-light-mode .il-section,
+html.im-light-mode .rn-page-hero,
+html.im-light-mode .im-wrap {
+  background: #F4F6FA !important;
+  color: #0F172A !important;
+}
+
+/* Header & Footer */
+html.im-light-mode .site-header,
+html.im-light-mode .main-header-bar,
+html.im-light-mode .ast-primary-header-bar {
+  background: rgba(255,255,255,0.95) !important;
+  border-bottom: 1px solid #DDE3EC !important;
+}
+html.im-light-mode .site-title a {
+  color: #1A2E05 !important;
+  text-shadow: none !important;
+}
+html.im-light-mode .main-header-menu .menu-link,
+html.im-light-mode .ast-header-menu-1 .menu-link {
+  color: #1E293B !important;
+}
+html.im-light-mode .main-header-menu .menu-link:hover,
+html.im-light-mode .main-header-menu .current-menu-item > .menu-link {
+  color: #4D7C0F !important;
+  text-shadow: none !important;
+}
+html.im-light-mode .site-footer,
+html.im-light-mode .ast-small-footer,
+html.im-light-mode .site-below-footer-wrap {
+  background: #FFFFFF !important;
+  border-top: 1px solid #DDE3EC !important;
+  color: #475569 !important;
+}
+html.im-light-mode .site-footer a { color: #4D7C0F !important; }
+
+/* Basliklar ve Metinler */
+html.im-light-mode h1, html.im-light-mode h2, html.im-light-mode h3, html.im-light-mode h4,
+html.im-light-mode .entry-title, html.im-light-mode .pf-info-title,
+html.im-light-mode .tr-name, html.im-light-mode .sl-vis-title,
+html.im-light-mode .im-cell-main, html.im-light-mode .im-bk-meta strong {
+  color: #0F172A !important;
+}
+html.im-light-mode p, html.im-light-mode .pf-stat-lbl, html.im-light-mode .pt-sec-sub,
+html.im-light-mode .pt-price-unit, html.im-light-mode .tr-bio, html.im-light-mode .sl-desc,
+html.im-light-mode .ts-stat-lbl, html.im-light-mode .im-kpi-lbl, html.im-light-mode .im-cell-sub {
+  color: #475569 !important;
+}
+
+/* Neon Vurgu Yazilari (Acik arka planda koyu yesil kontrast) */
+html.im-light-mode .pf-neon-text, html.im-light-mode .pt-neon, html.im-light-mode .tr-neon,
+html.im-light-mode .sl-neon, html.im-light-mode .ts-neon, html.im-light-mode .il-neon,
+html.im-light-mode .rn-neon, html.im-light-mode .im-neon,
+html.im-light-mode .pf-stat-num, html.im-light-mode .pt-price-val, html.im-light-mode .pt-res-big,
+html.im-light-mode .sl-total-val, html.im-light-mode .ts-stat-num, html.im-light-mode .im-kpi-num,
+html.im-light-mode .pf-latin, html.im-light-mode .tr-role, html.im-light-mode .ts-cat-tag,
+html.im-light-mode .sl-vis-sub, html.im-light-mode .im-member-bar strong {
+  color: #4D7C0F !important;
+  text-shadow: none !important;
+}
+
+/* Rozetler */
+html.im-light-mode .pf-badge, html.im-light-mode .pt-badge, html.im-light-mode .tr-badge,
+html.im-light-mode .sl-badge, html.im-light-mode .ts-badge, html.im-light-mode .il-badge,
+html.im-light-mode .rn-badge, html.im-light-mode .im-badge, html.im-light-mode .pt-card-tag,
+html.im-light-mode .tr-tag, html.im-light-mode .sl-eq-tag {
+  background: #ECFCCB !important;
+  color: #365314 !important;
+  border-color: #BEF264 !important;
+}
+
+/* Kartlar ve Paneller */
+html.im-light-mode .pf-info-card, html.im-light-mode .pt-card, html.im-light-mode .pt-price-card,
+html.im-light-mode .pt-trainer-card, html.im-light-mode .pt-calc-box, html.im-light-mode .pt-table-wrap,
+html.im-light-mode .tr-card, html.im-light-mode .tr-sched-section, html.im-light-mode .sl-card,
+html.im-light-mode .sl-calc-sec, html.im-light-mode .sl-step, html.im-light-mode .ts-stat-card,
+html.im-light-mode .ts-card, html.im-light-mode .ts-floor-sec, html.im-light-mode .ts-crowd-sec,
+html.im-light-mode .ts-cta, html.im-light-mode .il-card, html.im-light-mode .il-faq-item,
+html.im-light-mode .im-kpi-card, html.im-light-mode .im-table-wrap, html.im-light-mode .im-lock-card,
+html.im-light-mode .im-booking-card, html.im-light-mode .um,
+html.im-light-mode div.wpforms-container-full, html.im-light-mode body .ea-bootstrap {
+  background: #FFFFFF !important;
+  border-color: #DCE3EC !important;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06) !important;
+  color: #0F172A !important;
+}
+
+html.im-light-mode .pf-ex-box, html.im-light-mode .pt-calc-res, html.im-light-mode .tr-cert-box,
+html.im-light-mode .tr-day-col, html.im-light-mode .sl-spec-box, html.im-light-mode .sl-summary,
+html.im-light-mode .sl-extra-item, html.im-light-mode .ts-floor-info-box, html.im-light-mode .ts-mz,
+html.im-light-mode .ts-bars-wrap, html.im-light-mode .rn-step-chip,
+html.im-light-mode body .ea-bootstrap .ui-datepicker, html.im-light-mode body .ea-bootstrap .overview {
+  background: #F8FAFC !important;
+  border-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+html.im-light-mode .sl-visual {
+  background: linear-gradient(135deg, #ECFCCB, #F8FAFC) !important;
+  border-bottom-color: #DCE3EC !important;
+}
+
+/* Tablolar ve Listeler */
+html.im-light-mode .pt-table th, html.im-light-mode .im-table th {
+  background: #ECFCCB !important; color: #365314 !important; border-bottom-color: #BEF264 !important;
+}
+html.im-light-mode .pt-table td, html.im-light-mode .im-table td,
+html.im-light-mode .pf-ex-list li, html.im-light-mode .pt-list li,
+html.im-light-mode .tr-cert-list li, html.im-light-mode .ts-check-list li,
+html.im-light-mode .pt-res-row, html.im-light-mode .sl-sum-row,
+html.im-light-mode .il-faq-item summary, html.im-light-mode .sl-extra-left {
+  color: #1E293B !important;
+  border-color: #E2E8F0 !important;
+}
+
+/* Form Inputlari & Selectler */
+html.im-light-mode input[type="text"], html.im-light-mode input[type="email"],
+html.im-light-mode input[type="number"], html.im-light-mode input[type="password"],
+html.im-light-mode select, html.im-light-mode textarea,
+html.im-light-mode body .ea-bootstrap select, html.im-light-mode body .ea-bootstrap input,
+html.im-light-mode div.wpforms-container-full input, html.im-light-mode div.wpforms-container-full textarea {
+  background: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+}
+html.im-light-mode label, html.im-light-mode .wpforms-field-label,
+html.im-light-mode body .ea-bootstrap label {
+  color: #1E293B !important;
+}
+
+/* Sekme ve Filtre Butonlari */
+html.im-light-mode .pf-pill, html.im-light-mode .tr-filter-btn, html.im-light-mode .tr-sched-tab,
+html.im-light-mode .ts-filter-btn, html.im-light-mode .ts-floor-tab,
+html.im-light-mode .im-tab-btn, html.im-light-mode .im-filter-pill,
+html.im-light-mode .pf-btn-ghost, html.im-light-mode .pt-btn-outline,
+html.im-light-mode .sl-btn-ghost, html.im-light-mode .im-btn-ghost {
+  background: #F1F5F9 !important;
+  color: #1E293B !important;
+  border-color: #CBD5E1 !important;
+}
+html.im-light-mode .pf-pill.active, html.im-light-mode .tr-filter-btn.active,
+html.im-light-mode .tr-sched-tab.active, html.im-light-mode .ts-filter-btn.active,
+html.im-light-mode .ts-floor-tab.active, html.im-light-mode .im-tab-btn.active,
+html.im-light-mode .im-filter-pill.active {
+  background: #C6FF00 !important;
+  color: #080A0D !important;
+  border-color: #84CC16 !important;
+}
+
+/* Easy Appointments Takvim - Light Mode */
+html.im-light-mode body .ea-bootstrap .ui-datepicker-title,
+html.im-light-mode body .ea-bootstrap .ui-datepicker-month,
+html.im-light-mode body .ea-bootstrap .ui-datepicker-year { color: #0F172A !important; }
+html.im-light-mode body .ea-bootstrap table.ui-datepicker-calendar th,
+html.im-light-mode body .ea-bootstrap table.ui-datepicker-calendar th span { color: #4D7C0F !important; }
+html.im-light-mode body .ea-bootstrap .ui-datepicker-calendar td a {
+  background: #ECFCCB !important; color: #1A2E05 !important; border-color: #BEF264 !important;
+}
+html.im-light-mode body .ea-bootstrap .ui-datepicker-calendar td.ui-state-disabled span {
+  background: #F1F5F9 !important; color: #94A3B8 !important;
+}
+html.im-light-mode body .ea-bootstrap .time-value {
+  background: #FFFFFF !important; color: #0F172A !important; border-color: #CBD5E1 !important;
+}
+
+/* Google Maps - Acik Modda Orijinal Parlak Renkler */
+html.im-light-mode .il-map-frame { filter: none !important; }
+
+/* BMI Lock Overlay - Light Mode */
+html.im-light-mode .im-bmi-overlay { background: rgba(255,255,255,0.92) !important; }
+html.im-light-mode .im-bmi-overlay h4 { color: #365314 !important; }
+html.im-light-mode .im-bmi-overlay p { color: #334155 !important; }
+html.im-light-mode .im-notice { background: #ECFCCB !important; color: #1A2E05 !important; border-color: #84CC16 !important; }
+
+/* Floating Toggle Button - Light Mode */
+html.im-light-mode .im-theme-toggle {
+  background: #0F172A !important;
+  color: #C6FF00 !important;
+  border-color: #0F172A !important;
+}
+
+@media (max-width: 1024px) {
+  .im-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .im-booking-grid { grid-template-columns: 1fr; }
+}
